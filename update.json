@@ -1,20 +1,20 @@
 {
-  "versionCode": 17,
-  "versionName": "1.3.5",
+  "versionCode": 18,
+  "versionName": "1.3.6",
   "packageName": "com.cruze.automate",
   "apkName": "CruzeAutomate.apk",
-  "downloadUrl": "https://github.com/Cruzebc/cruze-automate-updates/releases/download/v1.3.5/CruzeAutomate.apk",
-  "sha256": "35b8e806b73959ae7b34c171a2d4b31adef6af35b500faf91037fe8477a0f0ee",
+  "downloadUrl": "https://github.com/Cruzebc/cruze-automate-updates/releases/download/v1.3.6/CruzeAutomate.apk",
+  "sha256": "6569ed5d19948964c43a03b79ec99e04945fdb8f06154d86d1a916b28a869cdb",
   "signingCertificateSha256": "C4:A1:26:09:2B:9B:2B:EA:51:0D:57:D5:7B:D0:5E:7A:C9:B5:77:7A:85:57:87:F1:A1:DA:9B:04:8C:4C:33:EA",
   "releaseNotes": [
-    "Cruze Automate version 1.3.5",
+    "Cruze Automate version 1.3.6",
     "Official Release Update",
-    "Added Weekly top client Award",
-    "Added offline poster designer",
-    "added Emergency token purchase",
-    "enhanced system stability",
-    "thanks for choosing Cruze Automate",
-    "For any challange reach out via app support"
+    "Added Alternative ussd feature",
+    "Improved offline poster designer",
+    "Added more than once limiter feature for bingwa sokoni offerd",
+    "Enhanced verifer engine to alert on every event",
+    "You can now choose were app clients to be saved, moddify their names and add prefix",
+    "Thanks For choosing Cruze AutoMate,For any challange reach out via app support"
   ],
   "mandatory": false
 }
